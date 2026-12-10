@@ -155,12 +155,12 @@ def main():
     horas_extra = pedir_entero(
         f"Horas extra trabajadas en el mes (0 a {MAX_HORAS_EXTRA}): ", 0, MAX_HORAS_EXTRA
     )
-    bono = pedir_decimal("Bono adicional (USD, puede ser 0): ", 0, True)
+    comisiones = pedir_decimal("Comisiones por ventas (USD, puede ser 0): ", 0, True)
 
     # --- Cálculo de ingresos ---------------------------------------------
     valor_hora = sueldo_base / HORAS_MENSUALES
     pago_horas_extra = horas_extra * valor_hora * RECARGO_HORAS_EXTRA
-    total_ingresos = sueldo_base + pago_horas_extra + bono
+    total_ingresos = sueldo_base + pago_horas_extra + bono + comisiones
 
     # --- Anticipos: no pueden superar el total de ingresos ---------------
     # Se pide después de calcular los ingresos para poder compararlos
@@ -194,7 +194,7 @@ def main():
     print("  INGRESOS")
     print(linea_valor("Sueldo base", sueldo_base))
     print(linea_valor(f"Horas extra ({horas_extra} h al 150%)", pago_horas_extra))
-    print(linea_valor("Bono adicional", bono))
+    print(linea_valor("Comisiones por ventas", comisiones))
     print(linea_valor("TOTAL INGRESOS", total_ingresos))
     print("-" * ANCHO_RECIBO)
     print("  DESCUENTOS")
