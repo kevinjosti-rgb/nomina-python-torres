@@ -69,9 +69,8 @@ El ejecutable se genera en la carpeta `dist`. Las carpetas `build` y `dist` no s
 
 | Colaborador | Usuario de GitHub | Mejora realizada | Commit |
 |---|---|---|---|
-| [Nombre del compañero 1] | [usuario1] | [Descripción de la mejora] | [Enlace](URL_DEL_COMMIT_1) |
-| [Nombre del compañero 2] | [usuario2] | [Descripción de la mejora] | [Enlace](URL_DEL_COMMIT_2) |
-| [Nombre del compañero 3] | [usuario3] | [Descripción de la mejora] | [Enlace](URL_DEL_COMMIT_3) |
+| Bryan Cabrera | bryancabrera000-stack | Agrega cálculo de comisiones por ventas | [Enlace](https://github.com/kevinjosti-rgb/nomina-python-torres/commit/55751c0) |
+
 
 ## Estructura del repositorio
 
